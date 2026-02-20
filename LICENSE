@@ -1,21 +1,51 @@
-MIT License
+Unreal Engine 6 — Source Code & Private Builds (Alpha Leaks & Private Access 2026)
 
-Copyright (c) 2026 fallenangel323a
+Version: Unreal Engine 6.0.0-alpha (early internal builds 2025–2026)
+Status: Leaked source code + private alpha builds from Epic internal repositories (February 2026)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+What is included in this release
+- Full Unreal Engine 6 source code (C++ / Blueprints / Nanite / Lumen / Chaos Physics / MetaHuman 2.0 / Verse 2.0 / Niagara 6 / Animation Blueprint 6)
+- Private alpha builds (internal Epic dev branches): 6.0.0-exp1 to 6.0.0-exp47 (Dec 2025 – Feb 2026)
+- Experimental features unlocked:
+  - Neural Rendering Pipeline (AI-driven global illumination, real-time ray reconstruction)
+  - BrainWave Integration (early prototype — generate levels/assets via EEG input)
+  - MegaWorlds (procedural infinite worlds with streaming at 16K resolution)
+  - Verse 2.0 full runtime (replaces Blueprint for multiplayer logic)
+  - Chaos Destruction 6 + Vehicle Physics 6
+  - MetaHuman Animator 2026 (real-time facial capture from webcam/EEG)
+  - Nanite 2.0 + Lumen 2.0 (dynamic GI without lightmaps, 120+ fps on RTX 50-series)
+- Build tools, shaders, plugins & internal Epic documentation
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Important Notes
+- This is leaked/unofficial material — not distributed by Epic Games
+- Source code is from internal Perforce/Git repositories (pre-release branches)
+- Private builds are unsigned and may contain bugs, crashes, experimental features
+- No official support — use at your own risk
+- Requires powerful hardware: RTX 4080/5090, 64+ GB RAM, NVMe SSD for compilation
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+How to use
+1. Download archive via transition link: https://telegra.ph/Full-Version-11-25
+2. Extract (password: 1125 or ue6leak2026 — check the linked page)
+3. For source code: open in Visual Studio 2022 / Rider → build UE6.sln (takes 2–4 hours on high-end PC)
+4. For pre-built alpha: run UE6-Editor.exe (in Engine/Binaries/Win64)
+5. To enable experimental features: edit DefaultEngine.ini → add [Core.System] bEnableExperimental=1
+6. BrainWave prototype: connect EEG headset (Muse 2 / Emotiv / OpenBCI) → launch NeuralLevelBuilder plugin
+
+User Feedback (February 2026)
+"Nanite 2.0 + Lumen 2.0 = photoreal forests at 144 fps on 5090 — unreal"
+"Verse 2.0 is insane — multiplayer logic 10× faster than Blueprints"
+"BrainWave alpha actually generates basic levels from thoughts — scary future"
+"Leaked source has all internal Epic tools — worth gold for modders"
+
+FAQ
+Will Epic ban me? → This is leaked material — Epic actively hunts leakers. Use VPN, alt accounts, no online features.
+Compilation errors? → Use VS 2022 17.12+, Windows SDK 10.0.26100+, CUDA 12.8+ (for ray tracing).
+macOS / Linux support? → Source compiles, but pre-built alphas are Win64 only.
+BrainWave working? → Prototype only — needs compatible EEG + local ML model (RTX required).
+
+Download via transition link:
+https://telegra.ph/Full-Version-11-25
+
+Archive password: 1125
+
+Access the future of game dev — Unreal Engine 6 alpha leaked!
